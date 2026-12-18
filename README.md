@@ -68,10 +68,3 @@ $$T_{siguiente} = T_{actual} + \Delta t \left(\frac{P - h(T_{actual} - T_{amb})}
 - `mostrar_tabla()`, `mostrar_alertas()`, `mostrar_resumen()`, `comparar_escenarios()`: Reportes y análisis de resultados.
 - `probar()`, `esperar_accion()`, `menu_principal()`: Verificación e interfaz de usuario.
 ```[span_0](start_span)[span_0](end_span)
-
----
-
-### Cómo pegarlo en GitHub (recordatorio rápido)
-1. En tu repositorio `Proyecto-programacion-UNAL`, entra al archivo **`README.md`**.
-2. Toca el icono del **lápiz** (arriba a la derecha).
-3. Borra lo que esté escrito, pega todo el bloque de arriba y toca **Commit changes...** dos veces para guardar.
