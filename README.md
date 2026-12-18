@@ -6,7 +6,7 @@ Simulador interactivo en Python que modela el cambio de temperatura de un motor 
 
 ---
 
-## 📌 Problema y modelo matemático
+## Problema y modelo matemático
 
 La variación de temperatura del motor en el tiempo se modela mediante la ecuación diferencial:
 
@@ -24,7 +24,7 @@ $$T_{siguiente} = T_{actual} + \Delta t \left(\frac{P - h(T_{actual} - T_{amb})}
 
 ---
 
-## ⚙️ Características principales
+## Características principales
 
 - **Perfiles de motor predefinidos:** Incluye rangos didácticos y valores sugeridos para motores **Pequeño**, **Mediano** y **Grande**, además de permitir el ingreso personalizado con validación de datos.
 - **Control térmico con ventilador:** Evalúa paso a paso el umbral de encendido del ventilador y cambia el coeficiente de enfriamiento ($h_{apagado}$ / $h_{encendido}$).
@@ -35,7 +35,7 @@ $$T_{siguiente} = T_{actual} + \Delta t \left(\frac{P - h(T_{actual} - T_{amb})}
 
 ---
 
-## 🚀 Cómo ejecutarlo
+##  Cómo ejecutarlo
 
 1. Abre el archivo del cuaderno (`.ipynb`) en **Google Colab** o **Jupyter Notebook**.
 2. Ejecuta **todas las celdas en orden**, desde la primera hasta la última.
@@ -45,7 +45,7 @@ $$T_{siguiente} = T_{actual} + \Delta t \left(\frac{P - h(T_{actual} - T_{amb})}
 
 ---
 
-## 📋 Opciones del menú interactivo
+## Opciones del menú interactivo
 
 1. **Definir el sistema:** Selecciona el tamaño del motor, usa valores sugeridos o ingrésalos manualmente, y confirma la refrigeración por aire.
 2. **Simular el calentamiento del motor:** Configura el nombre del escenario, intervalo de tiempo ($\Delta t$), máximo de pasos y frecuencia de muestreo.
@@ -58,7 +58,7 @@ $$T_{siguiente} = T_{actual} + \Delta t \left(\frac{P - h(T_{actual} - T_{amb})}
 
 ---
 
-## 📂 Estructura del código
+## Estructura del código
 
 - `leer_texto()` / `leer_numero()`: Validación de entradas por teclado y salida controlada (`SalidaPrograma`).
 - `seleccionar_refrigerante()`: Verifica el tipo de refrigeración compatible con el modelo (Aire).
